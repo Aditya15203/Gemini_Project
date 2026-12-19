@@ -28,7 +28,7 @@ st.markdown(styled_text, unsafe_allow_html=True)
 
 # Gemini Vision function
 def get_gimini_response(system_prompt, image, user_prompt):
-    model = genai.GenerativeModel('gemini-1.5-flash')
+    model = genai.GenerativeModel('gemini-3.5-flash-lite')
     response = model.generate_content([
         system_prompt,
         image,
